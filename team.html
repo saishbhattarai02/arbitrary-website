@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Team — Arbitary</title>
+  <link rel="icon" href="images/favicon.ico"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Arbitary</a>
+      <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero hero--dark">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Meet the People Behind the Pixels</p>
+          <h1 class="headline-gradient">Designers, Strategists, Engineers.</h1>
+          <p class="lede">We’re a tight team in Kathmandu building high-performance brands and products for clients worldwide.</p>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orb"></div>
+          <div class="glass glass--xl">
+            <img src="images/project2.jpg" alt="Studio vibe" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM GRID -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section-title reveal">Core Team</h3>
+        <div class="team-grid reveal">
+          <!-- card -->
+          <article class="team-card">
+            <img class="team-photo" src="images/avatar1.jpg" alt="Sarah Johnson" loading="lazy">
+            <h4>Sarah Johnson</h4>
+            <p class="role">Creative Director</p>
+            <p class="bio">Leads brand systems and product design. Ex-agency, obsessed with clarity and craft.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-photo" src="images/avatar2.jpg" alt="James Lee" loading="lazy">
+            <h4>James Lee</h4>
+            <p class="role">Lead Developer</p>
+            <p class="bio">Full-stack engineer shipping fast, accessible, and scalable experiences.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-photo" src="images/avatar3.jpg" alt="Emma Patel" loading="lazy">
+            <h4>Emma Patel</h4>
+            <p class="role">UI/UX Designer</p>
+            <p class="bio">Design systems, prototypes, and research that move metrics.</p>
+          </article>
+          <article class="team-card">
+            <img class="team-photo" src="images/avatar4.jpg" alt="Arun Thapa" loading="lazy">
+            <h4>Arun Thapa</h4>
+            <p class="role">Growth Strategist</p>
+            <p class="bio">Acquisition funnels, analytics, and content engines for compounding growth.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGO STRIP -->
+    <section class="section section--logos">
+      <div class="container">
+        <h3 class="section-title reveal">Trusted By</h3>
+        <div class="logo-strip reveal">
+          <img src="images/logo-client1.png" alt="Client 1" loading="lazy">
+          <img src="images/logo-client2.png" alt="Client 2" loading="lazy">
+          <img src="images/logo-client3.png" alt="Client 3" loading="lazy">
+          <img src="images/logo-client1.png" alt="Client 4" loading="lazy">
+          <img src="images/logo-client2.png" alt="Client 5" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (reuse component) -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section-title reveal">What Clients Say</h3>
+        <div class="testimonial">
+          <button class="ts-btn" data-prev aria-label="Previous">‹</button>
+          <div class="ts-viewport">
+            <figure class="ts-slide">
+              <img class="ts-avatar" src="images/avatar1.jpg" alt="Client photo" loading="lazy">
+              <figcaption>
+                <div class="stars">★★★★★</div>
+                <p>“A true partner. From research to launch, everything felt intentional.”</p>
+                <span class="byline">— P. R., Fintech</span>
+              </figcaption>
+            </figure>
+            <figure class="ts-slide">
+              <img class="ts-avatar" src="images/avatar2.jpg" alt="Client photo" loading="lazy">
+              <figcaption>
+                <div class="stars">★★★★★</div>
+                <p>“They gave us speed without sacrificing quality.”</p>
+                <span class="byline">— D. S., SaaS</span>
+              </figcaption>
+            </figure>
+          </div>
+          <button class="ts-btn" data-next aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h5>About Us</h5>
+        <p>Arbitary builds digital products and brands with speed and precision. Kathmandu-based. Global impact.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="foot-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email"/>
+          <button class="btn btn-small">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Arbitary Digital Marketing — Kathmandu, Nepal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

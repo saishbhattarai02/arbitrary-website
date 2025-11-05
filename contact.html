@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Arbitary</title>
+  <link rel="icon" href="images/favicon.ico"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Arbitary</a>
+      <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero hero--dark">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Let’s Build</p>
+          <h1 class="headline-gradient">Talk to the Team.</h1>
+          <p class="lede">New project, partnership, or quick question — we’d love to hear from you.</p>
+          <ul class="hero-kpis">
+            <li><strong>📍</strong> Kathmandu, Nepal</li>
+            <li><strong>✉️</strong> hello@arbitarydigital.com</li>
+            <li><strong>☎️</strong> +977-1-555-0123</li>
+          </ul>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orb"></div>
+          <div class="glass glass--xl">
+            <img src="images/project3.jpg" alt="Contact visuals" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORM + INFO -->
+    <section class="section">
+      <div class="container contact-grid">
+        <form class="contact-form card glass reveal" id="contact-form" action="https://formspree.io/f/mwkgyedv" method="POST">
+          <h3>Send a Message</h3>
+          <input type="text" name="name" placeholder="Your Name" required aria-label="Your Name">
+          <input type="email" name="_replyto" placeholder="Your Email" required aria-label="Your Email">
+          <textarea name="message" placeholder="Your Message" required aria-label="Your Message"></textarea>
+          <button class="btn btn-neon" type="submit">Send</button>
+          <p class="muted">By clicking Send, you agree to our privacy policy.</p>
+        </form>
+
+        <div class="glass reveal">
+          <h3>Visit Us</h3>
+          <p>Lazimpat, Kathmandu, Nepal</p>
+          <div class="map-wrap">
+            <iframe
+              title="Arbitary Office — Lazimpat, Kathmandu"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              style="border:0;border-radius:12px;"
+              width="100%" height="360"
+              src="https://www.google.com/maps?q=Lazimpat,+Kathmandu,+Nepal&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal" id="success-modal" aria-hidden="true" role="dialog" aria-labelledby="success-title">
+      <div class="modal-panel glass">
+        <h3 id="success-title">Message Sent ✅</h3>
+        <p>Thanks! We’ll get back to you shortly.</p>
+        <button class="btn btn-small" data-close-modal>Close</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h5>About Us</h5>
+        <p>Arbitary builds digital products and brands with speed and precision. Kathmandu-based. Global impact.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="foot-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email"/>
+          <button class="btn btn-small">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Arbitary Digital Marketing — Kathmandu, Nepal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

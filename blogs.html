@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blogs — Arbitary</title>
+  <link rel="icon" href="images/favicon.ico"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Arbitary</a>
+      <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO with video -->
+    <section class="hero hero--video">
+      <video class="hero-video" id="blog-hero-video" autoplay muted loop playsinline poster="images/project1.jpg">
+        <!-- add your own video at /videos/nebula.mp4 (or rename) -->
+        <source src="videos/nebula.mp4" type="video/mp4"/>
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Insights & Stories</p>
+          <h1 class="headline-gradient">Make Better Things, Faster.</h1>
+          <p class="lede">Playbooks, frameworks, and lessons from building for the real world.</p>
+          <button class="video-toggle btn btn-small" data-video-target="#blog-hero-video" aria-pressed="true">Pause Video</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED + SECONDARY -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section-title reveal">Latest Articles</h3>
+
+        <!-- featured -->
+        <article class="post-feature glass reveal">
+          <img src="images/project2.jpg" alt="Feature cover" loading="lazy">
+          <div class="post-body">
+            <span class="pill">Playbook</span>
+            <h2>Launch Faster: A 3-Week Shipping Framework</h2>
+            <p>Scope less, deliver more. The exact cadence we use to go from brief to live in 21 days.</p>
+            <a class="card-link" href="#">Read More</a>
+          </div>
+        </article>
+
+        <!-- two secondary -->
+        <div class="feature-grid reveal">
+          <article class="post-card glass">
+            <img src="images/project3.jpg" alt="Post cover" loading="lazy">
+            <div class="post-body">
+              <span class="pill">Design</span>
+              <h4>Design Systems that Reduce UI Debt</h4>
+              <p>A practical approach to ship consistent interfaces at speed.</p>
+              <a class="card-link" href="#">Read More</a>
+            </div>
+          </article>
+          <article class="post-card glass">
+            <img src="images/project1.jpg" alt="Post cover" loading="lazy">
+            <div class="post-body">
+              <span class="pill">Growth</span>
+              <h4>SEO in 2025: Speed, Intent, and Structure</h4>
+              <p>How to win attention without chasing hacks.</p>
+              <a class="card-link" href="#">Read More</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- older posts grid -->
+        <div class="blog-grid reveal">
+          <article class="blog-card">
+            <img src="images/project2.jpg" alt="Post cover" loading="lazy">
+            <h4>Micro-copy that Moves Conversions</h4>
+            <p>Words that reduce friction and drive action.</p>
+            <a class="card-link" href="#">Read More</a>
+          </article>
+          <article class="blog-card">
+            <img src="images/project3.jpg" alt="Post cover" loading="lazy">
+            <h4>Analytics Zero-to-One</h4>
+            <p>From baseline to dashboard in a week.</p>
+            <a class="card-link" href="#">Read More</a>
+          </article>
+          <article class="blog-card">
+            <img src="images/project1.jpg" alt="Post cover" loading="lazy">
+            <h4>Accessibility is a Feature</h4>
+            <p>Ship inclusive experiences by default.</p>
+            <a class="card-link" href="#">Read More</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h5>About Us</h5>
+        <p>Arbitary builds digital products and brands with speed and precision. Kathmandu-based. Global impact.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="foot-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email"/>
+          <button class="btn btn-small">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Arbitary Digital Marketing — Kathmandu, Nepal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

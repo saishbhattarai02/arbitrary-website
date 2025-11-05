@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Arbitary</title>
+  <link rel="icon" href="images/favicon.ico"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Arbitary</a>
+      <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero hero--dark">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Selected Work</p>
+          <h1 class="headline-gradient">Bold Interfaces. Measurable Results.</h1>
+          <p class="lede">From branding to product UX and growth funnels — here are outcomes we’re proud of.</p>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orb"></div>
+          <div class="glass glass--xl">
+            <img src="images/project1.jpg" alt="Case study" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar reveal" role="tablist" aria-label="Portfolio filters">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="web" role="tab">Web</button>
+          <button class="filter-btn" data-filter="branding" role="tab">Branding</button>
+          <button class="filter-btn" data-filter="strategy" role="tab">Strategy</button>
+          <button class="filter-btn" data-filter="marketing" role="tab">Marketing</button>
+        </div>
+
+        <!-- GRID -->
+        <div class="grid-cases reveal" id="portfolio-grid">
+          <article class="case-card" data-cat="web">
+            <img src="images/project1.jpg" alt="Nova — Web Redesign" loading="lazy">
+            <div class="case-meta">
+              <h4>Nova — Web Redesign</h4><span class="tag">Web</span>
+            </div>
+          </article>
+          <article class="case-card" data-cat="branding">
+            <img src="images/project2.jpg" alt="Flux — Brand System" loading="lazy">
+            <div class="case-meta">
+              <h4>Flux — Brand System</h4><span class="tag">Branding</span>
+            </div>
+          </article>
+          <article class="case-card" data-cat="strategy">
+            <img src="images/project3.jpg" alt="Atlas — Product Strategy" loading="lazy">
+            <div class="case-meta">
+              <h4>Atlas — Product Strategy</h4><span class="tag">Strategy</span>
+            </div>
+          </article>
+          <article class="case-card" data-cat="marketing">
+            <img src="images/project2.jpg" alt="Bloom — Growth Engine" loading="lazy">
+            <div class="case-meta">
+              <h4>Bloom — Growth Engine</h4><span class="tag">Marketing</span>
+            </div>
+          </article>
+          <article class="case-card" data-cat="web branding">
+            <img src="images/project3.jpg" alt="Helio — Storefront + ID" loading="lazy">
+            <div class="case-meta">
+              <h4>Helio — Storefront + ID</h4><span class="tag">Web • Branding</span>
+            </div>
+          </article>
+          <article class="case-card" data-cat="web strategy">
+            <img src="images/project1.jpg" alt="Peak — Site + KPI" loading="lazy">
+            <div class="case-meta">
+              <h4>Peak — Site + KPI</h4><span class="tag">Web • Strategy</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h5>About Us</h5>
+        <p>Arbitary builds digital products and brands with speed and precision. Kathmandu-based. Global impact.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="foot-links">
+          <li><a href="services.html">Services</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email"/>
+          <button class="btn btn-small">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Arbitary Digital Marketing — Kathmandu, Nepal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

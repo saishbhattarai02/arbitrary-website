@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services — Arbitary</title>
+  <link rel="icon" href="images/favicon.ico"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet"/>
+</head>
+<body class="theme-dark">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a class="logo" href="index.html">Arbitary</a>
+      <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+      <nav aria-label="Primary">
+        <ul id="site-nav" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO with animated orb gradient -->
+    <section class="hero hero--dark">
+        <!-- HYBRID HERO MEDIA: video + particles -->
+         <div class="hero-media" aria-hidden="true">
+             <video class="hero-video" id="hero-video" autoplay muted loop playsinline poster="images/project1.jpg">
+             <source src="videos/nebula-loop.mp4" type="video/mp4" />
+             </video>
+             <canvas id="particles"></canvas>
+         </div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Capabilities</p>
+          <h1 class="headline-gradient">Strategy. Design. Build. Grow.</h1>
+          <p class="lede">End-to-end services to take you from idea to impact.</p>
+        </div>
+        <div class="hero-art reveal">
+          <div class="orb orb--float"></div>
+          <div class="glass glass--xl">
+            <img src="images/project1.jpg" alt="Capabilities" loading="lazy">
+          </div>
+        </div>
+      </div>
+      <canvas id="particles" aria-hidden="true"></canvas>
+    </section>
+
+    <!-- SERVICES GRID -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section-title reveal">What We Do</h3>
+        <div class="grid-cards reveal">
+          <article class="card"><div class="card-icon">📊</div><h4>Insights & Analytics</h4><p>Baselines, KPIs, and dashboards for confident decisions.</p></article>
+          <article class="card"><div class="card-icon">🎨</div><h4>Brand & Identity</h4><p>Distinct systems — logos, color, and voice that scale.</p></article>
+          <article class="card"><div class="card-icon">🖥️</div><h4>Web & Product</h4><p>Accessible, fast, and reliable interfaces.</p></article>
+          <article class="card"><div class="card-icon">🚀</div><h4>Digital Strategy</h4><p>Acquisition, content, and growth loops that compound.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="section">
+      <div class="container">
+        <h3 class="section-title reveal">Our Process</h3>
+        <ol class="process-row reveal">
+          <li class="process-step"><span class="dot">1</span><h5>Discover</h5><p>Research, goals, constraints.</p></li>
+          <li class="process-step"><span class="dot">2</span><h5>Design</h5><p>Flows, wireframes, prototypes.</p></li>
+          <li class="process-step"><span class="dot">3</span><h5>Develop</h5><p>Accessible, performant build.</p></li>
+          <li class="process-step"><span class="dot">4</span><h5>Deliver</h5><p>QA, launch, measurement.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section section--logos">
+      <div class="container contact-band reveal">
+        <div class="band-item">✉️ <span>hello@arbitarydigital.com</span></div>
+        <div class="band-item">☎️ <span>+977-1-555-0123</span></div>
+        <a class="btn btn-neon" href="contact.html">Start a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h5>About Us</h5>
+        <p>Arbitary builds digital products and brands with speed and precision. Kathmandu-based. Global impact.</p>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="foot-links">
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Newsletter</h5>
+        <form class="newsletter" action="#" method="post" novalidate>
+          <input type="email" placeholder="Your email"/>
+          <button class="btn btn-small">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <p class="copy">© 2025 Arbitary Digital Marketing — Kathmandu, Nepal</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
